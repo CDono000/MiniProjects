@@ -7,4 +7,5 @@ Will contain various languages and is mostly for learning a new skill or prep fo
 # Current Projects
 
 Mine Sweeper in Java
+
 Mine Sweeper in C
