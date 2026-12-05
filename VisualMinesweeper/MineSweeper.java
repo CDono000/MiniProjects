@@ -1,7 +1,13 @@
-import java.awt.*;
-import java.awt.event.*;
+import java.awt.Component;
+import java.awt.GridLayout;
+import java.awt.event.MouseAdapter;
+import java.awt.event.MouseEvent;
 import java.util.Random;
-import javax.swing.*;
+
+import javax.swing.JButton;
+import javax.swing.JFrame;
+import javax.swing.JOptionPane;
+import javax.swing.SwingUtilities;
  
 public class MineSweeper {
     public static void main(String[] args) {
@@ -32,6 +38,7 @@ public class MineSweeper {
             }
         }
 
+        // Places all the mines
         int[][] board = new int[height][width];
         for (int i = 0; i < mines; i++){
             int XCoord = rng.nextInt(width);
@@ -83,7 +90,6 @@ public class MineSweeper {
                                 System.exit(0);
                             }
                             else{
-                                boolean win = true;
                                 int count = 0;
                                 Component[] vals = game.getContentPane().getComponents();
                                 for (int i=0;i < vals.length;i++){

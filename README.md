@@ -9,3 +9,5 @@ Will contain various languages and is mostly for learning a new skill or prep fo
 Mine Sweeper in Java
 
 Mine Sweeper in C
+
+Tic Tac Toe Bot in Haskell
